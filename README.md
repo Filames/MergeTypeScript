@@ -1,11 +1,11 @@
-#Setup
+# Setup
 1) Install ts-node locally in your project or globally
 ```npm install -g ts-node```
 2) Open Terminal ( Use cmd )
 3) Run your TypeScript file directly
 ```ts-node Main.ts```
 
-#Expected Output
+# Expected Output
 ```
 TestCase 1: Normal Number
 [
